@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mako - Menu de Acesso</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e6e9f0;
+            display: flex;
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .menu-container {
+            width: 450px;
+            max-width: 90%;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background-color: #ffffff;
+        }
+
+        .menu-title {
+            color: #38761d;
+            font-size: 1.8em;
+            margin-bottom: 5px;
+        }
+
+        .menu-subtitle {
+            color: #777;
+            font-size: 0.9em;
+            margin-bottom: 40px; /* Mais espaço antes do portão */
+            font-style: italic;
+        }
+
+        /* Estilo do botão principal (Portão) */
+        .gate-button {
+            display: inline-block;
+            background-color: #4CAF50; 
+            color: white;
+            padding: 15px 30px; /* Botão maior */
+            text-decoration: none; 
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s, transform 0.1s;
+            box-shadow: 0 6px #38761d; /* Sombra mais pronunciada */
+            border: none;
+            cursor: pointer;
+        }
+
+        .gate-button:hover {
+            background-color: #45a049;
+            transform: translateY(-3px);
+            box-shadow: 0 9px #38761d;
+        }
+        
+        .gate-button:active {
+            transform: translateY(0);
+            box-shadow: 0 4px #38761d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        
+        <h1 class="menu-title">Mako, A IA Perfeita Para Matemática! 🧮</h1>
+        
+        <p class="menu-subtitle">(Sem ofender a Perplexity e a Cici, respeitosamente)</p>
+
+        <a 
+            href="https://makinimaskich-dev.github.io/MakoChatIA23/" 
+            target="_blank" 
+            class="gate-button"
+        >
+            Acessar Mako Chat IA (O Portão)
+        </a>
+        <p style="margin-top: 15px; color: #555;">Clique acima para iniciar o motor do Mako!</p>
+
+    </div>
+    
+</body>
+</html>
